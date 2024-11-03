@@ -1,0 +1,80 @@
+## Available Functions
+
+### 1. `start()`
+Initializes the typing test. This function sets up the typing sample and begins tracking user input.
+
+**Example Usage:**
+```javascript
+Quill.start();
+```
+
+### 2. `reset()`
+Resets the typing test to its initial state. It clears the user input, updates the displayed text, and resets the timer and WPM display.
+
+**Example Usage:**
+```javascript
+Quill.reset();
+```
+
+### 3. `getWPM()`
+Calculates and returns the user's words per minute (WPM) based on their input and the time taken.
+
+**Returns**: `Number` - The calculated WPM.
+
+**Example Usage:**
+```javascript
+const wpm = Quill.getWPM();
+console.log(`Your WPM is: ${wpm}`);
+```
+
+### 4. `getAdvice(wpm)`
+Provides feedback based on the user's WPM.
+
+**Parameters:**
+
+- `wpm`: `Number` - The user's calculated WPM.
+
+**Returns:** `String` - Advice tailored to the user's typing speed.
+
+**Example Usage:**
+```javascript
+const advice = Quill.getAdvice(75);
+console.log(advice); // "Advice: Challenge yourself with advanced typing tests..."
+```
+
+### 5. `debug()`
+Logs the current WPM and typing test status to the console for debugging purposes. This can help you see what's happening in real-time.
+
+**Example Usage:**
+```javascript
+Quill.debug();
+```
+
+### 6. `timedReset(enabled, cooldown)`
+Resets the typing test after a specified cooldown period if enabled. This function helps manage the timing of tests.
+
+**Parameters:**
+
+- `enabled`: `Boolean` - A flag to enable or disable the cooldown.
+- `cooldown`: `Number` - The duration of the cooldown in milliseconds.
+
+**Example Usage:**
+```javascript
+Quill.timedReset(true, 5000); // Resets after 5 seconds
+```
+
+### 7. `textRandomiser(length)`
+Randomizes the typing text length based on the specified length. This can be used to generate different typing challenges.
+
+**Parameters:**
+
+- `length`: `Number` - The maximum length of the random text.
+
+**Example Usage:**
+```javascript
+const randomText = Quill.textRandomiser(20);
+console.log(randomText); // Outputs a random string with a maximum length of 20
+```
+
+# Note:
+These functions provide the core functionalities of the Quill typing test module, allowing users to interact with and utilize the typing test capabilities effectively.
