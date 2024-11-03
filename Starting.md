@@ -12,4 +12,4 @@ To use the Quill module in your project, follow these steps:
 
 3. **Start Typing**: Use the provided functions to start and manage the typing test.
 
-Refer to the [Example Implementation](Example_Implementation.md) for a complete setup.
+Refer to the [Example Implementation](Example) for a complete setup.
