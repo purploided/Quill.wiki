@@ -7,6 +7,6 @@ This wiki provides a comprehensive guide to using and implementing the Quill mod
 ## Table of Contents
 
 - [Introduction](Introduction)
-- [Getting Started](Getting_Started)
-- [API Reference](API_Reference)
-- [Example Implementation](Example_Implementation)
+- [Getting Started](Getting Started)
+- [API Reference](API Reference)
+- [Example Implementation](Example Implementation)
