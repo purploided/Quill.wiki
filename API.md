@@ -76,5 +76,31 @@ const randomText = Quill.textRandomiser(20);
 console.log(randomText); // Outputs a random string with a maximum length of 20
 ```
 
+### 8. `highlightText(hcG, hcR)`
+Highlights text based on correct and incorrect typing.
+
+**Parameters:**
+
+- `hcG`: `String` - Correct text highlighted color
+- `hcR`: `String` - Incorrect text highlighted color
+
+**Example Usage:**
+```javascript
+Quill.highlightText("blue", "yellow");
+```
+
+### 9. `timeLimit(enabled, time)`
+Adds a time limit to your typing test
+
+**Parameters:**
+
+- `enabled`: `Boolean` - Set to true to enable it.
+- `time`: `Number` - How long you want the end user to be typing for.
+
+**Example Usage:**
+```javascript
+Quill.timeLimit(true, 10000); // 10 second typing test
+```
+
 # Note:
 These functions provide the core functionalities of the Quill typing test module, allowing users to interact with and utilize the typing test capabilities effectively.
