@@ -12,5 +12,7 @@
       * [5. `debug()`](https://github.com/purploided/Quill/wiki/API#5-debug)
       * [6. `timedReset()`](https://github.com/purploided/Quill/wiki/API#6-timedresetenabled-cooldown)
       * [7. `textRandomiser()`](https://github.com/purploided/Quill/wiki/API#7-textrandomiserlength)
+      * [8. `highlightText()`](https://github.com/purploided/Quill/wiki/API#8-highlighttexthcg-hcr)
+      * [9. `timeLimit()`](https://github.com/purploided/Quill/wiki/API#9-timelimitenabled-time)
     * [Note](https://github.com/purploided/Quill/wiki/API#note)
   * [Example](https://github.com/purploided/Quill/wiki/Example)
