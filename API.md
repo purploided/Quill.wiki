@@ -1,11 +1,17 @@
 ## Available Functions
 
-### 1. `start()`
+### 1. `start(uie, tt, wpmE)`
 Initializes the typing test. This function sets up the typing sample and begins tracking user input.
+
+**Parameters:**
+
+- `uie`: `String` - User Input, the part you type in.
+- `tt`: `String` - The generated text part.
+- `wpmE`: `String` - WPM counter.
 
 **Example Usage:**
 ```javascript
-Quill.start();
+Quill.start("userInput", "typer", "wpm");
 ```
 
 ### 2. `reset()`
