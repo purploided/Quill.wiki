@@ -5,7 +5,7 @@
   * [Getting Started](https://github.com/purploided/Quill/wiki/Starting)
   * [API Reference](https://github.com/purploided/Quill/wiki/API)
     * [Available Functions](https://github.com/purploided/Quill/wiki/API#available-functions)
-      * [1. `start()`](https://github.com/purploided/Quill/wiki/API#1-start)
+      * [1. `start()`](https://github.com/purploided/Quill/wiki/API#1-startuie-tt-wpmE)
       * [2. `reset()`](https://github.com/purploided/Quill/wiki/API#2-reset)
       * [3. `getWPM()`](https://github.com/purploided/Quill/wiki/API#3-getwpm)
       * [4. `getAdvice()`](https://github.com/purploided/Quill/wiki/API#4-getadvicewpm)
