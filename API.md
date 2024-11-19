@@ -1,6 +1,6 @@
 ## Available Functions
 
-### 1. `start(uie, tt, wpmE)`
+### 1. `start(uie, tt, wpmE, aceElement)`
 Initializes the typing test. This function sets up the typing sample and begins tracking user input.
 
 **Parameters:**
@@ -8,10 +8,11 @@ Initializes the typing test. This function sets up the typing sample and begins 
 - `uie`: `String` - User Input, the part you type in.
 - `tt`: `String` - The generated text part.
 - `wpmE`: `String` - WPM counter.
+- `aceElement`: `String` - Accuracy counter (if enabled).
 
 **Example Usage:**
 ```javascript
-Quill.start("userInput", "typer", "wpm");
+Quill.start("userInput", "typer", "wpm", "accuracyP");
 ```
 
 ### 2. `reset()`
@@ -24,8 +25,6 @@ Quill.reset();
 
 ### 3. `getWPM()`
 Calculates and returns the user's words per minute (WPM) based on their input and the time taken.
-
-**Returns**: `Number` - The calculated WPM.
 
 **Example Usage:**
 ```javascript
@@ -106,6 +105,60 @@ Adds a time limit to your typing test
 **Example Usage:**
 ```javascript
 Quill.timeLimit(true, 10000); // 10 second typing test
+```
+
+### 10. `preset(number)`
+Lets you use a pre-made preset for Quill.
+
+**Parameters:**
+
+- `number`: `Number` - Preset choice.
+
+**Example Usage:**
+```javascript
+Quill.preset(2); // second preset
+```
+
+### 11. `highlightPreset(name)`
+Lets you use a pre-made preset for text highlighting.
+
+**Parameters:**
+
+- `name`: `String` - Preset choice.
+
+**Example Usage:**
+```javascript
+Quill.highlightPreset(samurai); // dark red and gold colors
+```
+
+### 12. `wpmHider()`
+Hides the wpm and accuracy (if enabled) elements until you've finished the test.
+
+**Example Usage:**
+```javascript
+Quill.wpmHider();
+```
+
+### 13. `getAccuracy()`
+Gets the accuracy of your typing.
+
+**Example Usage:**
+```javascript
+const accuracy = Quill.getAccuracy();
+console.log(`Your typing accuracy is: ${accuracy}`);
+```
+
+
+### 14. `ace(defineAccuracyElement)`
+Updates the accuracy element on your page.
+
+**Parameters:**
+
+- `defineAccuracyElement`: `String` - Accuracy element.
+
+**Example Usage:**
+```javascript
+Quill.ace("accuracyP"); // Updates the accuracy of 'accuracyP'.
 ```
 
 # Note:
