@@ -19,6 +19,6 @@
      * [12. `wpmHider()`](https://github.com/purploided/Quill/wiki/API#12-wpmhider)
      * [13. `getAccuracy()`](https://github.com/purploided/Quill/wiki/API#13-getaccuracy)
      * [14. `ace()`](https://github.com/purploided/Quill/wiki/API#14-acedefineaccuracyelement)
-     * [15. `spellingBee()`](https://github.com/purploided/Quill/wiki/API#15-spellingbee)
+     * [15. `spellingBee()`](https://github.com/purploided/Quill/wiki/API#15-spellingbeeenabled)
     * [Note](https://github.com/purploided/Quill/wiki/API#note)
   * [Example](https://github.com/purploided/Quill/wiki/Example)
