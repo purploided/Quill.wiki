@@ -161,5 +161,19 @@ Updates the accuracy element on your page.
 Quill.ace("accuracyP"); // Updates the accuracy of 'accuracyP'.
 ```
 
+### 15. `spellingBee(enabled)`
+Enables spelling bee minigame.
+
+**Parameters:**
+
+- `enabled`: `Boolean` - Enables it true/false.
+
+**Example Usage:**
+```javascript
+Quill.spellingBee(true); // Enables the spelling bee, randomly picks a word from the list.
+
+// -- Rest of code here --
+```
+
 # Note:
 These functions provide the core functionalities of the Quill typing test module, allowing users to interact with and utilize the typing test capabilities effectively.
