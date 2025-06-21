@@ -107,31 +107,7 @@ Adds a time limit to your typing test
 Quill.timeLimit(true, 10000); // 10 second typing test
 ```
 
-### 10. `preset(number)`
-Lets you use a pre-made preset for Quill.
-
-**Parameters:**
-
-- `number`: `Number` - Preset choice.
-
-**Example Usage:**
-```javascript
-Quill.preset(2); // second preset
-```
-
-### 11. `highlightPreset(name)`
-Lets you use a pre-made preset for text highlighting.
-
-**Parameters:**
-
-- `name`: `String` - Preset choice.
-
-**Example Usage:**
-```javascript
-Quill.highlightPreset(samurai); // dark red and gold colors
-```
-
-### 12. `wpmHider()`
+### 10. `wpmHider()`
 Hides the wpm and accuracy (if enabled) elements until you've finished the test.
 
 **Example Usage:**
@@ -139,7 +115,7 @@ Hides the wpm and accuracy (if enabled) elements until you've finished the test.
 Quill.wpmHider();
 ```
 
-### 13. `getAccuracy()`
+### 11. `getAccuracy()`
 Gets the accuracy of your typing.
 
 **Example Usage:**
@@ -149,7 +125,7 @@ console.log(`Your typing accuracy is: ${accuracy}`);
 ```
 
 
-### 14. `ace(defineAccuracyElement)`
+### 12. `ace(defineAccuracyElement)`
 Updates the accuracy element on your page.
 
 **Parameters:**
@@ -161,7 +137,7 @@ Updates the accuracy element on your page.
 Quill.ace("accuracyP"); // Updates the accuracy of 'accuracyP'.
 ```
 
-### 15. `spellingBee(enabled)`
+### 13. `spellingBee(enabled)`
 Enables spelling bee minigame.
 
 **Parameters:**
