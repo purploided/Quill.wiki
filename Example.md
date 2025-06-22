@@ -11,7 +11,7 @@ This section provides an example of how to implement the Quill module in a simpl
     <title>Quill Typing Test</title>
 </head>
 <body>
-    <script src="https://api.re-find.net/quill-module.js"></script>
+    <script src="https://api.purploid.xyz/quill-module.js"></script>
     <h1>Quill Typing Test</h1>
     <p id="typer">Press the start button to begin!</p>
     <input type="text" id="userInput" placeholder="Start typing here..." autofocus />
