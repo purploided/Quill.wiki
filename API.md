@@ -68,17 +68,18 @@ Resets the typing test after a specified cooldown period if enabled. This functi
 Quill.timedReset(true, 5000); // Resets after 5 seconds
 ```
 
-### 7. `textRandomiser(length)`
+### 7. `textRandomiser(length, modifier)`
 Randomizes the typing text length based on the specified length. This can be used to generate different typing challenges.
 
 **Parameters:**
 
 - `length`: `Number` - The maximum length of the random text.
+- `modifier`: `Number` - The maximum length modifier of the random text.
 
 **Example Usage:**
 ```javascript
-const randomText = Quill.textRandomiser(20);
-console.log(randomText); // Outputs a random string with a maximum length of 20
+const randomText = Quill.textRandomiser(20, 4);
+console.log(randomText); // Outputs a random string with a maximum length of 20 and a modifier of 4
 ```
 
 ### 8. `highlightText(hcG, hcR)`
