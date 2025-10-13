@@ -1,4 +1,4 @@
-![quillbac](https://github.com/user-attachments/assets/8206442b-517d-4609-a091-6e4f64194496)
+<img width="420" height="240" alt="quill-wiki-footer" src="https://github.com/user-attachments/assets/86ed1012-1f6f-4ab7-9f27-f71b8d38dd50" />
 
  * [Home](https://github.com/purploided/Quill/wiki)
  * [Introduction](https://github.com/purploided/Quill/wiki/Introduction)
