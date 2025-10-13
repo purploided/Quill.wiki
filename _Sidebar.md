@@ -1,4 +1,4 @@
-<img width="246" height="144" alt="quill-wiki-footer" src="https://github.com/user-attachments/assets/86ed1012-1f6f-4ab7-9f27-f71b8d38dd50" />
+<img width="256" height="144" alt="quill-wiki-footer" src="https://github.com/user-attachments/assets/86ed1012-1f6f-4ab7-9f27-f71b8d38dd50" />
 
  * [Home](https://github.com/purploided/Quill/wiki)
  * [Introduction](https://github.com/purploided/Quill/wiki/Introduction)
