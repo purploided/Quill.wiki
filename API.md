@@ -152,5 +152,19 @@ Quill.spellingBee(true); // Enables the spelling bee, randomly picks a word from
 // -- Rest of code here --
 ```
 
+### 14. `catch_()`
+Enables the catch function.
+
+**Parameters:**
+
+- //
+
+**Example Usage:**
+```javascript
+Quill.catch_(); // Enables the catch function, which stops users from prematurely ending the typing test by pressing enter.
+
+// -- Rest of code here --
+```
+
 # Note:
 These functions provide the core functionalities of the Quill typing test module, allowing users to interact with and utilize the typing test capabilities effectively.
