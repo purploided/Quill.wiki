@@ -18,5 +18,6 @@
      * [11. `getAccuracy()`](https://github.com/purploided/Quill/wiki/API#13-getaccuracy)
      * [12. `ace()`](https://github.com/purploided/Quill/wiki/API#14-acedefineaccuracyelement)
      * [13. `spellingBee()`](https://github.com/purploided/Quill/wiki/API#15-spellingbeeenabled)
+     * [14. `catch_()`](https://github.com/purploided/Quill/wiki/API#15-catch__)
     * [Note](https://github.com/purploided/Quill/wiki/API#note)
   * [Example](https://github.com/purploided/Quill/wiki/Example)
